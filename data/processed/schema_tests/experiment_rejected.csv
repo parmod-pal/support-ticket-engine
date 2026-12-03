@@ -1,0 +1,3 @@
+ticket_id,customer_id,message,category,row_number,rejection_reason
+T102,C202,Delivery delayed,,3,Missing values: ['category']
+T103,C203,Refund requested,Refund,4,Row contains extra values

@@ -1,0 +1,9 @@
+ticket_id,customer_id,message,category
+T001,C101,My payment failed,Payment
+T002,C102,Where is my delivery,Delivery
+T003,C103,I want a refund,Refund
+T004,C104,My application is crashing,Technical
+T005,C105,Payment was deducted twice,Payment
+T006,C106,My order has not arrived,Delivery
+T007,C107,Please cancel my order,Refund
+T008,C108, ,Technical

@@ -1,0 +1,3 @@
+ticket_id,customer_id,message,category
+T201,C301,"<p>MY PAYMENT failed &amp; Please Help</p>",Payment
+T202,C302,"  MY DELIVERY IS LATE  ",Delivery

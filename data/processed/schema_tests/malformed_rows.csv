@@ -1,0 +1,4 @@
+ticket_id,customer_id,message,category
+T101,C201,Payment failed,Payment
+T102,C202,Delivery delayed
+T103,C203,Refund requested,Refund,ExtraValue

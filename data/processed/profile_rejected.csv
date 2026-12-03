@@ -1,0 +1,2 @@
+ticket_id,customer_id,message,category,row_number,rejection_reason
+T008,C108, ,Technical,9,Ticket message cannot be empty
